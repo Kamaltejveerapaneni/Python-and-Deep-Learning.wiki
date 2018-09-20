@@ -1,6 +1,6 @@
-# Team ID:- 13<br>
-Partner 1: Kamal Tej Veerapaneni   	Class id - 31<br>
-Partner 2: Vinay maturi 		Class id - 17<br>
+# Team ID:13<br>
+Name: Kamal Tej Veerapaneni   	ID : 31<br>
+Name: Vinay maturi 		ID:  17<br>
 
 [Youtube Link](https://youtu.be/DrIvZlsu9jg)<br>
 ## Introduction:<br>
@@ -65,3 +65,7 @@ Code:
 Output:<br>
 
 ![](https://github.com/Kamaltejveerapaneni/Python-and-Deep-Learning/blob/master/Lab%20Assignments/Lab_Assignment_1/Documentation/5_output.PNG)
+
+<br>
+
+pdf link:![](https://github.com/Kamaltejveerapaneni/Python-and-Deep-Learning/blob/master/Lab%20Assignments/Lab_Assignment_1/Documentation/Lab_Assignment.pdf)
