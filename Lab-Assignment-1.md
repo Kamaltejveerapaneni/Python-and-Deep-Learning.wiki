@@ -57,11 +57,11 @@ Showed inheritance by taking Patient class as base class and Multiple inheritanc
 ### Task 5:<br>
 Import the url through request library and assign  link to a variable and then open the link and converts it in to html using soup = BeautifulSoup(getLink, “html.parser”) and prints the header for the wiki page
 
+Code:
 <br>
-Code:<br><br>
 ![](https://github.com/Kamaltejveerapaneni/Python-and-Deep-Learning/blob/master/Lab%20Assignments/Lab_Assignment_1/Documentation/5_code.PNG)
 
 <br>
-**Output:**<br>
+Output:<br>
 
 ![](https://github.com/Kamaltejveerapaneni/Python-and-Deep-Learning/blob/master/Lab%20Assignments/Lab_Assignment_1/Documentation/5_output.PNG)
