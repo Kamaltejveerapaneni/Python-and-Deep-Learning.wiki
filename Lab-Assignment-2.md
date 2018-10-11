@@ -1,8 +1,7 @@
 
-**LAB ASSGINMENT 2**<br>
-Team ID:- 13<br>
+**Team ID:- 13**<br>
 Partner 1: **Kamal Tej Veerapaneni**    Id - 31<br>
-Partner 2: **Vinay Maturi**	            Id - 17<br>
+Partner 2: **Vinay Maturi**	        Id - 17<br>
 ***
 
 **YouTube Link:** https://youtu.be/xSwrpo3Yhlo 
