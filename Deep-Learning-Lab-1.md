@@ -41,7 +41,8 @@ Activation Function: relu   <br>                          Loss:0.0659
 ![](https://github.com/Kamaltejveerapaneni/Python-and-Deep-Learning/blob/master/Lab%20Assignments/Lab_Assignment_3/documentation/linear/10-128.png)
 Graph Link for tensor board:<br>
 
- 
+ ![](https://github.com/Kamaltejveerapaneni/Python-and-Deep-Learning/blob/master/Lab%20Assignments/Lab_Assignment_3/documentation/linear/tensor.png)
+<br>
 
 Batch Size:128<br>
 Epoch:30<br>
