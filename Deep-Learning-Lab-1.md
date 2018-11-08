@@ -35,10 +35,10 @@ Batch Size:128<br>
 Epoch:10<br>
 Optimizer: rmsprop<br>
 Activation Function: relu   <br>                          Loss:0.0659
- 
+ ![](https://github.com/Kamaltejveerapaneni/Python-and-Deep-Learning/blob/master/Lab%20Assignments/Lab_Assignment_3/documentation/linear/lin-10-128-rms.png)
+<br>
 
-
- 
+![](https://github.com/Kamaltejveerapaneni/Python-and-Deep-Learning/blob/master/Lab%20Assignments/Lab_Assignment_3/documentation/linear/10-128.png)
 Graph Link for tensor board:<br>
 
  
@@ -48,45 +48,47 @@ Epoch:30<br>
 Optimizer: rmsprop<br>
 Activation Function: relu<br>
 
- 
-
-
+ ![](https://github.com/Kamaltejveerapaneni/Python-and-Deep-Learning/blob/master/Lab%20Assignments/Lab_Assignment_3/documentation/linear/lin-30-128.png)
 Batch Size: 64<br>
 Epoch: 10<br>
 Optimizer: rms prop<br>
 Activation Function: relu<br><br>
  
- 
+![](https://github.com/Kamaltejveerapaneni/Python-and-Deep-Learning/blob/master/Lab%20Assignments/Lab_Assignment_3/documentation/linear/lin-10-64-rms.png)
+<br>
+![](https://github.com/Kamaltejveerapaneni/Python-and-Deep-Learning/blob/master/Lab%20Assignments/Lab_Assignment_3/documentation/linear/10-64.png)
+
 Batch Size:64<br>
 Epoch:30<br>
 Optimizer:rms prop<br>
 Activation Function:relu<br>
  
 
-
+![](https://github.com/Kamaltejveerapaneni/Python-and-Deep-Learning/blob/master/Lab%20Assignments/Lab_Assignment_3/documentation/linear/lin-30-64.png)
 
 Batch Size:64<br>
 Epoch:10<br>
 Optimizer:sgd<br>
 Activation Function:relu<br><br>
  
-
+![](https://github.com/Kamaltejveerapaneni/Python-and-Deep-Learning/blob/master/Lab%20Assignments/Lab_Assignment_3/documentation/linear/lin-10-64-sgd.png)
 Batch Size:64<br>
 Epoch:30<br>
 Optimizer:sgd<br>
 Activation Function:relu<br><br>
- 
+![](https://github.com/Kamaltejveerapaneni/Python-and-Deep-Learning/blob/master/Lab%20Assignments/Lab_Assignment_3/documentation/linear/lin-30-64-sgd.png)
 Batch Size:64<br>
 Epoch:10<br>
 Optimizer:sgd<br>
 Activation Function: sigmoid<br><br>
- 
+ ![](https://github.com/Kamaltejveerapaneni/Python-and-Deep-Learning/blob/master/Lab%20Assignments/Lab_Assignment_3/documentation/linear/10-64-sgd-sigmoid.png)
+
 Batch Size:30<br>
 Epoch:64<br>
 Optimizer: sgd<br>
 Activation Function: sigmoid<br><br>
 
- 
+ ![](https://github.com/Kamaltejveerapaneni/Python-and-Deep-Learning/blob/master/Lab%20Assignments/Lab_Assignment_3/documentation/linear/30-64-sgd-sigmoid.png)
 **Question 2:**<br>
  Implement *Logistic Regression with any data set of your choice.<br>
 
@@ -107,20 +109,22 @@ Epoch:10<br>
 Optimizer:SGD<br>
 Activation Function:softmax<br><br>
 
- 
+![](https://github.com/Kamaltejveerapaneni/Python-and-Deep-Learning/blob/master/Lab%20Assignments/Lab_Assignment_3/documentation/Log/Log-10-128.png)
+<br>
 
 **Graph Link for tensor board:**<br>
- 
+![](https://github.com/Kamaltejveerapaneni/Python-and-Deep-Learning/blob/master/Lab%20Assignments/Lab_Assignment_3/documentation/Log/output%2010-128.png)
+
 **Loss and Accuracy Values:**<br>
 Batch Size:50<br>
 Epoch:10<br>
 Optimizer:SGD<br>
 Activation Function:softmax<br>
-
+![](https://github.com/Kamaltejveerapaneni/Python-and-Deep-Learning/blob/master/Lab%20Assignments/Lab_Assignment_3/documentation/Log/10-50-log.png)
  
 **Graph Link for tensor board:**<br>
  
-
+![](https://github.com/Kamaltejveerapaneni/Python-and-Deep-Learning/blob/master/Lab%20Assignments/Lab_Assignment_3/documentation/Log/10-50.PNG)
 **Loss and Accuracy Values:**<br>
 
 Batch Size:128<br>
@@ -128,14 +132,14 @@ Epoch:20<br>
 Optimizer:SGD<br>
 Activation Function:softmax<br><br>
 
- 
+![](https://github.com/Kamaltejveerapaneni/Python-and-Deep-Learning/blob/master/Lab%20Assignments/Lab_Assignment_3/documentation/Log/20-128.png)
 
 **Loss and Accuracy Values:** <br>
 Batch Size:128<br>
 Epoch:10<br>
 Optimizer:RMS prop<br>
 Activation Function:softmax<br><br>
- 
+ ![](https://github.com/Kamaltejveerapaneni/Python-and-Deep-Learning/blob/master/Lab%20Assignments/Lab_Assignment_3/documentation/Log/Log-rmsprop.png)
 
 
 
