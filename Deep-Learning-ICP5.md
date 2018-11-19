@@ -8,6 +8,7 @@
 https://youtu.be/AObxetEXVb8<br>
 
 **Github Source Code Link: **<br>
+![](https://github.com/Kamaltejveerapaneni/Python-and-Deep-Learning/tree/master/In%20Class%20Exercises/DeepLearning_Lesson5)
 
 Introduction:<br>
 
