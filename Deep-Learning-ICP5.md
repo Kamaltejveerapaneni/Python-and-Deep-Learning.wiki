@@ -9,12 +9,12 @@ https://youtu.be/AObxetEXVb8<br>
 
 # Introduction:<br>
 
-In this assignment, we worked on MNIST datasets to achieve text classification and evaluated the model for accuracy.<br>
+* In this assignment, we worked on MNIST datasets to achieve text classification and evaluated the model for accuracy.<br>
 
 # Objective:<br>
 
-Increase the Performance of model by adding layers like convolutional.<br>
-Show how the performance is varied<br>
+1. Increase the Performance of model by adding layers like convolutional.<br>
+2. Show how the performance is varied<br>
 
 
 # Approaches:<br>
