@@ -1,8 +1,7 @@
 
 **Member 1 Name: Kamal Tej Veerapaneni**<br>
 **Class id: 31**<br>
-**Member 2 Name: Vinay Maturi**<br>
-**Class id: 17**<br>
+
 **ICP team ID: 10**<br>
 **Video Link:**<br>
 https://youtu.be/AObxetEXVb8<br>
