@@ -40,7 +40,7 @@ Activation Function: relu                         Loss:0.0065 ,Acc:0.9985<br>
 **Question 2:**<br>
 Implement the text classification with RNN/LSTM model, with a new dataset which is not used in the class<br>
 
-**Workflow: **
+**Workflow:**
 The result is shown using Tensor board .Here we can see the code along with Loss and Accuracy values<br> 
 Important to note: Used a different data set known as collections.csv and shown the graph plots<br>
 
